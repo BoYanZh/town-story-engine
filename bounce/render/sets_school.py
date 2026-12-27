@@ -211,7 +211,7 @@ def school_hall(rng, lk):
                 B.box((mid, y + f * 0.1, 5.2), (g1 - g0 - 0.6, 0.2, 4.4), trim)
                 B.box((mid, y + f * 0.2, 5.2), (g1 - g0 - 1.0, 0.12, 4.0), cork)
                 for k in range(9):
-                    B.box((mid + rng.uniform(-2.4, 2.4), y + f * 0.3, 5.2 + rng.uniform(-1.4, 1.4)),
+                    B.box((mid + rng.uniform(-2.4, 2.4), y + f * (0.3 + k * 0.005), 5.2 + rng.uniform(-1.4, 1.4)),
                           (rng.uniform(0.7, 1.2), 0.04, rng.uniform(0.8, 1.3)), rng.choice(paper))
                 posters(B, rng, g0, g1, y, 8.2, 11.4, f, pcols, every=(4, 5))
             elif kind == "fountain":
