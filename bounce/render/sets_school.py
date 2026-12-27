@@ -622,8 +622,8 @@ def school_front(rng, lk):
     flag.box((-20.2, -29.0, 16.4), (3.4, 0.08, 2.2), mat("flag", "#ef4444", 0.6))
     flag.box((-21.3, -29.0, 16.95), (1.2, 0.09, 1.1), mat("flag2", "#2563eb", 0.6))
     flag.box((24.0, -27.5, 2.6), (12.0, 0.6, 3.4), mat("signboard", "#14532d", 0.6))
-    flag.box((19.0, -27.5, 0.8), (0.6, 0.6, 1.6), concrete)
-    flag.box((29.0, -27.5, 0.8), (0.6, 0.6, 1.6), concrete)
+    flag.box((19.0, -27.5, 0.8), (0.6, 0.5, 1.6), concrete)
+    flag.box((29.0, -27.5, 0.8), (0.6, 0.5, 1.6), concrete)
     for k in range(6):
         flag.box((-40.0 + k * 1.4, -29.5, 1.0), (0.15, 2.4, 2.0), mat("rack", "#64748b", 0.4))
     flag.build()
